@@ -1,5 +1,7 @@
 # 📖 Dictionary Web App
 
+🌐 **Live Demo:** [dictionaryofwords.netlify.app](https://dictionaryofwords.netlify.app)
+
 A fully functional dictionary web application built with **React** and **Tailwind CSS**. Search any English word to instantly get its definitions, pronunciation, parts of speech, example sentences, synonyms, antonyms, and related images — all wrapped in a clean, soft green UI.
 
 ---
